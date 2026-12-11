@@ -1,0 +1,31 @@
+[
+  {
+    "_comment": "TEMPLATE. Copy this file to targets.json next to XP12-AIRAC-Manager.exe (or the .py), edit it, then restart the app. No rebuild is needed.",
+    "_comment_2": "Use a unique id. A rule with a built-in id replaces that built-in rule. Delete this example rule and add your own.",
+    "_comment_3": "root_markers locate the data folder inside the zip. require lists files that must exist there. destination is relative to the X-Plane 12 root; {aircraft} is the detected aircraft folder name.",
+    "_comment_4": "detect is a case-insensitive regex for the aircraft folder under Aircraft/. require_hint is optional: the rule is used only when one of these words is in the archive path.",
+
+    "id": "example-fms",
+    "name": "Example Aircraft FMS (template)",
+    "group": "aircraft",
+
+    "root_markers": ["navdata/routes.dat"],
+    "require": ["navdata/airports.dat", "navdata/routes.dat"],
+    "require_counts": {"navdata/procedures/*": 1},
+    "optional": ["navdata/cycle_info.txt"],
+    "require_hint": ["example", "ex-fms"],
+    "hints": {"example": 60, "fms": 40},
+
+    "cycle_files": ["navdata/cycle_info.txt", "cycle_info.txt"],
+    "destination": "Aircraft/{aircraft}",
+    "detect": "(?i)example\\s*(aircraft|fms)",
+    "fallback_folder": "Example Aircraft",
+
+    "clean": ["navdata"],
+    "backup_globs": ["*"],
+    "priority": 60,
+
+    "note": "Template rule. Change the names, markers and destination for your aircraft.",
+    "ui_note": "Example only. Delete this rule or replace it with a real aircraft."
+  }
+]

@@ -1,0 +1,5 @@
+# Runtime needs Python 3.10+ with tkinter (included in the official Windows and macOS installers).
+# No runtime packages are required. This one adds drag-and-drop of .zip files:
+tkinterdnd2
+# Build only:
+pyinstaller>=6.0
