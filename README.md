@@ -3,6 +3,15 @@
 One AIRAC `.zip` → correct X-Plane 12 install paths, automatic backups, cycle tracking.
 Native Python desktop app (tkinter). No browser, no installer, no runtime packages.
 
+## Download (Windows)
+
+No install and no Python needed:
+[XP12-AIRAC-Manager.exe](https://github.com/Dukers-hub/XP12-AIRAC-Manager/releases/latest/download/XP12-AIRAC-Manager.exe)
+(about 18 MB). Release notes and older files are on the
+[Releases page](https://github.com/Dukers-hub/XP12-AIRAC-Manager/releases).
+The app is not code-signed, so Windows SmartScreen can show a warning: choose
+**More info**, then **Run anyway**.
+
 | File | Purpose |
 |---|---|
 | `XP12-AIRAC-Manager.py` | the app (GUI and `--scan` mode) |
